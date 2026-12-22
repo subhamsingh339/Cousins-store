@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SHARMA STORE — everyday finds, thoughtfully selected.">
+<title>SHARMA STORE | Everyday Finds</title>
+<style>
+:root{--ink:#171717;--muted:#737373;--line:#e9e9e9;--paper:#fff;--soft:#f7f7f5;--accent:#222}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.topbar{background:#171717;color:#fff;text-align:center;padding:9px 12px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);z-index:5}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-size:20px;font-weight:850;letter-spacing:.12em;text-decoration:none;color:var(--ink)}.navlinks{display:flex;gap:28px}.navlinks a{color:#333;text-decoration:none;font-size:13px}.navright{display:flex;align-items:center;gap:14px}.iconbtn{border:0;background:none;padding:8px;font-size:13px}.cartbtn{border:1px solid var(--ink);padding:10px 15px;background:#fff;font-size:12px}.hero{display:grid;grid-template-columns:1fr 1fr;min-height:490px;background:var(--soft);margin-top:26px}.hero-copy{padding:clamp(35px,7vw,82px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}.hero h1{font-size:clamp(38px,5vw,65px);line-height:1.02;letter-spacing:-.055em;margin:18px 0 15px;max-width:480px}.hero p{color:#666;line-height:1.7;font-size:14px;max-width:360px}.primary{display:inline-block;background:var(--ink);color:white;text-decoration:none;border:1px solid var(--ink);padding:14px 21px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-top:18px}.hero-image{min-height:360px;background:#ddd url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1400&q=85') center/cover no-repeat}
+.section{padding:74px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:26px;gap:20px}.sectionhead h2{font-size:30px;letter-spacing:-.04em;margin:8px 0 0}.sectionhead p{color:var(--muted);font-size:13px;margin:0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}.filter{border:1px solid var(--line);background:#fff;border-radius:30px;padding:9px 15px;font-size:11px;color:#555}.filter.active{background:var(--ink);color:#fff;border-color:var(--ink)}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{min-width:0}.photo{position:relative;background:var(--soft);aspect-ratio:1/1.08;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}.product:hover .photo img{transform:scale(1.04)}.tag{position:absolute;left:12px;top:12px;background:white;padding:6px 8px;font-size:9px;letter-spacing:.1em;text-transform:uppercase}.add{position:absolute;bottom:12px;left:12px;right:12px;background:white;border:0;padding:12px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:0;transform:translateY(5px);transition:.2s}.product:hover .add,.add:focus{opacity:1;transform:none}.product h3{font-size:13px;font-weight:600;margin:13px 0 5px}.price{font-size:13px}.old{color:#999;text-decoration:line-through;margin-left:7px;font-size:11px}.note{font-size:11px;color:var(--muted);margin-top:7px}
+.banner{background:#f2f2ef;padding:46px;text-align:center}.banner h2{font-size:29px;letter-spacing:-.04em;margin:10px 0}.banner p{font-size:13px;color:#666;line-height:1.6}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:32px 0}.feature{text-align:center;padding:18px}.feature strong{font-size:12px}.feature p{font-size:11px;color:var(--muted);line-height:1.5}
+footer{border-top:1px solid var(--line);padding:35px 0 24px}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot p,.foot a{font-size:11px;color:var(--muted);text-decoration:none;line-height:1.8}.footlinks{display:flex;gap:18px;flex-wrap:wrap}.copyright{border-top:1px solid var(--line);margin-top:24px;padding-top:18px;color:#999;font-size:10px}
+.overlay{position:fixed;inset:0;background:#0006;z-index:10;opacity:0;pointer-events:none;transition:.2s}.overlay.open{opacity:1;pointer-events:auto}.drawer{position:fixed;right:0;top:0;height:100%;width:min(420px,100%);background:#fff;z-index:11;transform:translateX(100%);transition:.25s;padding:25px;display:flex;flex-direction:column}.drawer.open{transform:none}.drawhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}.drawhead h2{font-size:17px;margin:0}.close{border:0;background:none;font-size:22px}.cartitems{overflow:auto;flex:1;padding:15px 0}.cartitem{display:grid;grid-template-columns:70px 1fr auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}.cartitem img{width:70px;height:76px;object-fit:cover;background:var(--soft)}.cartitem strong{font-size:12px}.cartitem small{display:block;color:var(--muted);margin-top:5px}.qty{display:flex;gap:8px;align-items:center;margin-top:8px}.qty button{border:1px solid var(--line);background:#fff;width:23px;height:23px}.remove{border:0;background:none;color:#888;font-size:10px;text-decoration:underline}.total{border-top:1px solid var(--line);padding-top:17px}.totalrow{display:flex;justify-content:space-between;font-size:14px;font-weight:700}.checkout{width:100%;background:var(--ink);color:white;border:0;padding:15px;margin-top:15px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.empty{color:var(--muted);font-size:13px;text-align:center;padding:45px 0}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#171717;color:white;padding:12px 18px;font-size:12px;opacity:0;transition:.2s;z-index:20;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr}.hero-image{min-height:280px;order:-1}.hero-copy{padding:38px 28px}.products{grid-template-columns:repeat(2,1fr);gap:18px 12px}.section{padding:52px 0}.add{opacity:1;transform:none}.features{grid-template-columns:1fr;gap:0}.banner{padding:35px 20px}}
+@media(max-width:420px){.wrap{width:calc(100% - 28px)}.logo{font-size:17px}.nav{height:64px}.cartbtn{padding:8px 10px}.sectionhead h2{font-size:25px}}
+</style>
+</head>
+<body>
+<div class="topbar">A little something for every day · Welcome to SHARMA STORE</div>
+<header><div class="wrap nav">
+<a class="logo" href="#">SHARMA STORE</a>
+<nav class="navlinks"><a href="#shop">Shop all</a><a href="#about">Our approach</a><a href="#contact">Contact</a></nav>
+<div class="navright"><button class="iconbtn" id="searchBtn" aria-label="Search">⌕</button><button class="cartbtn" id="openCart">BAG (<span id="cartCount">0</span>)</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="hero-copy"><span class="eyebrow">The everyday edit</span><h1>Good finds.<br>Simple living.</h1><p>Discover useful, thoughtful picks for your home, your routine and everything in between.</p><a class="primary" href="#shop">Explore the store</a></div>
+<div class="hero-image" role="img" aria-label="Minimal lifestyle product photography"></div>
+</section>
+<section class="section" id="shop">
+<div class="sectionhead"><div><span class="eyebrow">A few favourites</span><h2>Shop the collection</h2></div><p>Everyday essentials, all in one place.</p></div>
+<div class="filters" id="filters">
+<button class="filter active" data-cat="All">All products</button><button class="filter" data-cat="Tech">Tech</button><button class="filter" data-cat="Home">Home</button><button class="filter" data-cat="Lifestyle">Lifestyle</button><button class="filter" data-cat="Accessories">Accessories</button>
+</div>
+<div class="products" id="products"></div>
+<p class="note">Product photos and prices shown are sample placeholders. Replace them with your verified products, supplier details and actual prices before publishing.</p>
+</section>
+<section class="banner" id="about"><span class="eyebrow">A simpler way to shop</span><h2>Useful things. Thoughtfully picked.</h2><p>SHARMA STORE brings together everyday finds in one easy-to-browse place.<br>We’re building a store around convenience, clarity and good value.</p></section>
+<div class="features">
+<div class="feature"><strong>Easy browsing</strong><p>Explore a considered mix of everyday categories.</p></div>
+<div class="feature"><strong>Clear product details</strong><p>Know what you’re choosing before you order.</p></div>
+<div class="feature"><strong>Here to help</strong><p>Reach out with questions about products and orders.</p></div>
+</div>
+</main>
+<footer id="contact"><div class="wrap"><div class="foot"><div><a class="logo" href="#">SHARMA STORE</a><p>Good finds for everyday life.</p></div><div><strong style="font-size:11px">Get in touch</strong><p>Add your business email and customer-support details here before launch.</p></div><div class="footlinks"><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></div></div><div class="copyright">© <span id="year"></span> SHARMA STORE. Demo storefront.</div></div></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag" aria-modal="true" role="dialog"><div class="drawhead"><h2>Your bag</h2><button class="close" id="closeCart" aria-label="Close bag">×</button></div><div class="cartitems" id="cartItems"></div><div class="total"><div class="totalrow"><span>Subtotal</span><span id="subtotal">₹0</span></div><button class="checkout" id="checkout">Continue to checkout</button><p class="note">Demo only — checkout and payment processing are not connected.</p></div></aside>
+<div class="toast" id="toast">Added to your bag</div>
+<script>
+const products=[
+{id:1,name:"Everyday Wireless Headphones",cat:"Tech",price:1499,old:1999,tag:"Popular",img:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80"},
+{id:2,name:"Minimal Desk Clock",cat:"Home",price:799,old:999,tag:"",img:"https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&w=700&q=80"},
+{id:3,name:"Classic Everyday Watch",cat:"Accessories",price:1299,old:1699,tag:"",img:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"},
+{id:4,name:"Reusable Travel Bottle",cat:"Lifestyle",price:499,old:649,tag:"",img:"https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=700&q=80"},
+{id:5,name:"Compact Speaker",cat:"Tech",price:999,old:1299,tag:"New",img:"https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=80"},
+{id:6,name:"Soft Ambient Lamp",cat:"Home",price:1099,old:1399,tag:"",img:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=80"},
+{id:7,name:"Daily Carry Tote",cat:"Lifestyle",price:599,old:799,tag:"",img:"https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=700&q=80"},
+{id:8,name:"Everyday Sunglasses",cat:"Accessories",price:699,old:899,tag:"",img:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=700&q=80"}
+];
+let cart={};
+const money=n=>"₹"+n.toLocaleString("en-IN");
+function renderProducts(category="All",term=""){const root=document.getElementById("products");const list=products.filter(p=>(category==="All"||p.cat===category)&&p.name.toLowerCase().includes(term.toLowerCase()));root.innerHTML=list.map(p=>`<article class="product"><div class="photo"><img src="${p.img}" alt="${p.name}" loading="lazy">${p.tag?`<span class="tag">${p.tag}</span>`:""}<button class="add" onclick="add(${p.id})">Add to bag</button></div><h3>${p.name}</h3><div class="price">${money(p.price)} <span class="old">${money(p.old)}</span></div></article>`).join("")||'<p>No products found.</p>'}
+function add(id){cart[id]=(cart[id]||0)+1;renderCart();document.getElementById("toast").classList.add("show");setTimeout(()=>document.getElementById("toast").classList.remove("show"),1300)}
+function renderCart(){const count=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById("cartCount").textContent=count;const entries=Object.entries(cart);document.getElementById("cartItems").innerHTML=entries.length?entries.map(([id,q])=>{const p=products.find(x=>x.id===+id);return `<div class="cartitem"><img src="${p.img}" alt=""><div><strong>${p.name}</strong><small>${money(p.price)} each</small><div class="qty"><button onclick="changeQty(${id},-1)">−</button><span>${q}</span><button onclick="changeQty(${id},1)">+</button></div></div><button class="remove" onclick="removeItem(${id})">Remove</button></div>`}).join(""):'<div class="empty">Your bag is empty.<br>Find something you like and add it here.</div>';const total=entries.reduce((s,[id,q])=>s+products.find(p=>p.id===+id).price*q,0);document.getElementById("subtotal").textContent=money(total)}
+function changeQty(id,d){cart[id]+=d;if(cart[id]<=0)delete cart[id];renderCart()}function removeItem(id){delete cart[id];renderCart()}
+function toggleCart(open){document.getElementById("drawer").classList.toggle("open",open);document.getElementById("overlay").classList.toggle("open",open)}
+document.getElementById("openCart").onclick=()=>toggleCart(true);document.getElementById("closeCart").onclick=()=>toggleCart(false);document.getElementById("overlay").onclick=()=>toggleCart(false);
+document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderProducts(b.dataset.cat)});
+document.getElementById("searchBtn").onclick=()=>{const term=prompt("Search products");if(term!==null){document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));document.querySelector('[data-cat="All"]').classList.add("active");renderProducts("All",term)}};
+document.getElementById("checkout").onclick=()=>alert("This is a demo storefront. Connect a secure checkout and payment provider before accepting real orders.");
+document.getElementById("year").textContent=new Date().getFullYear();renderProducts();renderCart();
+</script>
+</body></html>
